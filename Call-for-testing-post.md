@@ -1,6 +1,6 @@
 ## Maintenance
-* [The Snapcraft Forum](https://forum.snapcraft.io)
-* [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
+* [x] [The Snapcraft Forum](https://forum.snapcraft.io/t/call-for-testing-the-unofficial-open-syobon-action-snap/10451)
+* [ ] [Reddit r/ubuntu subreddit](https://www.reddit.com/r/Ubuntu)
 
 ## Call for testing: The unofficial Open Syobon Action snap
 I would like to announce a call of testing for the open-syobon-action snap.  [Open Syobon Action (オープンしょぼんのアクション)](https://github.com/angelXwind/OpenSyobonAction) is an open-source cross-platform port of the unforgiving Japanese platformer using SDL by ちく(Chiku) et. al..
