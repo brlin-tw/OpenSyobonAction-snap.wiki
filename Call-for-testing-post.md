@@ -28,5 +28,7 @@ or, in a terminal:
 * Do you notice any problems during the gameplay?
 
 ## How to contribute
-Here's the source repository of the snap: <https://github.com/Lin-Buo-Ren/OpenSyobonAction-snap>  
-Please report any issues regarding the use of this snap to the issue tracker: <https://github.com/Lin-Buo-Ren/OpenSyobonAction-snap/issues>
+Here's the source repository of the snap:  
+<https://github.com/Lin-Buo-Ren/OpenSyobonAction-snap>  
+Please report any issues regarding the use of this snap to the issue tracker:  
+<https://github.com/Lin-Buo-Ren/OpenSyobonAction-snap/issues>
