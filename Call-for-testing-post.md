@@ -23,7 +23,7 @@ or, in a terminal:
     open-syobon-action
 
 ## What to test
-* Can you properly launch game?
+* Can you properly launch the game?
 * Can you use the joystick after connecting the snap to the `joystick` confinement interface?
 * Do you notice any problems during the gameplay?
 
